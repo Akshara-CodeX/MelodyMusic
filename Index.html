@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melody - Music App</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <aside class="sidebar">
+        <div class="profile">
+            <div class="profile-img">
+                <i class="fa-solid fa-user"></i>
+            </div>
+            <h2>Akshara</h2>
+        </div>
+
+        <div class="menu">
+            <div class="menu-item">
+                <i class="fa-solid fa-user-plus"></i>
+                <span>Add Account</span>
+            </div>
+            <div class="menu-item">
+                <i class="fa-regular fa-clock"></i>
+                <span>Recents</span>
+            </div>
+            <div class="menu-item">
+                <i class="fa-solid fa-arrow-trend-up"></i>
+                <span>Updates</span>
+            </div>
+            <div class="menu-item">
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </div>
+        </div>
+
+        <div class="logout">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>Log Out</span>
+        </div>
+    </aside>
+
+    <main class="main">
+        <div class="search-bar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+                type="text"
+                placeholder="What do you want to listen to?">
+        </div>
+        <div class="card-container">
+            <div class="card music">
+                <div class="card-icon">
+                    <i class="fa-solid fa-music"></i>
+                </div>
+                <h2>Music</h2>
+                <p>Your favourite songs and albums</p>
+            </div>
+            <div class="card podcast">
+                <div class="card-icon">
+                    <i class="fa-solid fa-microphone"></i>
+                </div>
+                <h2>Podcast</h2>
+                <p>Listen to the latest episodes</p>
+            </div>
+            <div class="card made">
+                <div class="card-icon">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <h2>Made For You</h2>
+                <p>Personalized recommendations</p>
+            </div>
+            <div class="card release">
+                <div class="card-icon">
+                    <i class="fa-solid fa-fire"></i>
+                </div>
+                <h2>New Releases</h2>
+                <p>Top new songs and albums</p>
+            </div>
+        </div>
+    </main>
+</div>
+
+<footer class="player">
+    <div class="song">
+        <div class="song-img"></div>
+        <div class="song-details">
+            <h3>Dai Dai</h3>
+            <p>Shakira, BrunoMars</p>
+        </div>
+    </div>
+    <div class="controls">
+        <div class="icons">
+            <i class="fa-solid fa-shuffle"></i>
+            <i class="fa-solid fa-backward-step"></i>
+            <button class="play-btn">
+                <i class="fa-solid fa-play"></i>
+            </button>
+            <i class="fa-solid fa-forward-step"></i>
+            <i class="fa-solid fa-repeat"></i>
+        </div>
+        <div class="progress">
+            <span>1:20</span>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+            <span>3:46</span>
+        </div>
+    </div>
+    <div class="fav">
+        <i class="fa-regular fa-heart"></i>
+    </div>
+</footer>
+
+<nav class="bottom-nav">
+    <div class="nav-item active">
+        <i class="fa-solid fa-house"></i>
+        <span>Home</span>
+    </div>
+    <div class="nav-item">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <span>Search</span>
+    </div>
+    <div class="nav-item">
+        <i class="fa-solid fa-book"></i>
+        <span>Library</span>
+    </div>
+    <div class="nav-item">
+        <i class="fa-solid fa-crown"></i>
+        <span>Premium</span>
+    </div>
+    <div class="nav-item">
+        <i class="fa-solid fa-plus"></i>
+        <span>Create</span>
+    </div>
+</nav>
+
+</body>
+</html>
